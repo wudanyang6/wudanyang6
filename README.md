@@ -21,4 +21,4 @@
 
 - 博客：<https://wudanyang6.github.io/>
 - 订阅：<https://wudanyang6.github.io/feed.xml>
-- 想说点什么：[开个 issue](https://github.com/wudanyang6/wudanyang6.github.io/issues)
+- 想说点什么：[issue下面评论](https://github.com/wudanyang6/wudanyang6.github.io/issues)
